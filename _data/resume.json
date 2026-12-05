@@ -1,37 +1,313 @@
 {
-  "basics": {"name": "Alex Rivera", "label": "PhD Candidate in Economics", "affiliation": "Example University", "email": "alex.rivera@example.edu", "location": "Department of Economics, Example City", "image": "assets/photo.svg",
-    "summary": "I am an applied microeconomist studying how labor markets respond to public policy, using administrative data. I am on the 2026-27 job market.",
-    "cvUrl": "files/cv.pdf",
-    "profiles": [{"network": "Google Scholar", "url": "https://scholar.google.com"}, {"network": "SSRN", "url": "https://ssrn.com"}, {"network": "ORCID", "url": "https://orcid.org"}]},
+  "basics": {
+    "name": "Ossi Tahvonen",
+    "label": "Ph.D. Candidate in Economics, University of Helsinki",
+    "affiliation": "University of Helsinki – Helsinki Graduate School of Economics",
+    "email": "ossi.tahvonen@helsinki.fi",
+    "location": "Helsinki, Finland",
+    "summary": "Research fields: Labor Economics, Health Economics, Economics of Education",
+    "cvUrl": "",
+    "profiles": [
+      {
+        "network": "Website",
+        "url": "https://ossitahvonen.github.io/"
+      }
+    ]
+  },
   "research": {
-    "interests": ["Labor economics", "Public economics", "Applied econometrics"],
-    "featured": {"label": "Job market paper", "title": "Minimum Wages, Monitoring and the Quality of Matches", "coauthors": [],
-      "abstract": "I study how a large minimum wage increase changes who gets hired and how long matches last. Using linked employer-employee records, I find that firms hire fewer but more productive workers, and that separations fall among incumbents. A search model with monitoring costs rationalizes these patterns and implies modest welfare gains for low-wage workers.",
-      "links": [{"label": "PDF", "url": "files/jmp.pdf"}, {"label": "Slides", "url": "files/slides.pdf"}, {"label": "Online appendix", "url": "files/appendix.pdf"}]},
+    "interests": [
+      "Labor Economics",
+      "Health Economics",
+      "Economics of Education"
+    ],
+    "featured": {
+      "label": "Job Market Paper",
+      "title": "Cash Transfers, Health, and the Transition to Adulthood",
+      "coauthors": [],
+      "abstract": "",
+      "links": [
+        {
+          "label": "PDF",
+          "url": "https://ossitahvonen.github.io/jmp_tahvonen.pdf"
+        }
+      ]
+    },
     "papers": [
-      {"title": "Training Subsidies and Job Mobility", "status": "Working paper", "venue": "", "year": "2026", "coauthors": ["Jordan Lee", "Sam Okafor"], "abstract": "We evaluate a workforce training subsidy using a staggered rollout across regions. Participants move to higher-paying firms within two years.", "links": [{"label": "PDF", "url": "files/training.pdf"}]},
-      {"title": "Commuting Costs and Labor Supply", "status": "Published", "venue": "Journal of Labor Economics", "year": "2025", "coauthors": ["Jordan Lee"], "abstract": "", "links": [{"label": "Journal", "url": "https://example.org/jole"}]},
-      {"title": "Firm Wage Premia After Automation", "status": "Work in progress", "venue": "", "year": "", "coauthors": [], "abstract": "", "links": []}
-    ]},
+      {
+        "title": "Gender Inequality Reinforced: The Impact of a Child's Health Shock on Parents' Labor Market Trajectories",
+        "status": "Published",
+        "venue": "Demography",
+        "year": "2023",
+        "coauthors": [
+          "Maria Vaalavuo",
+          "Henri Salokangas"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "DOI",
+            "url": "https://doi.org/10.1215/00703370-10828906"
+          }
+        ]
+      },
+      {
+        "title": "The Debt Burden of Job Loss in a Nordic Welfare State",
+        "status": "Submitted",
+        "venue": "IZA Discussion Paper No. 17940",
+        "year": "",
+        "coauthors": [
+          "Ohto Kanninen",
+          "Hannu Karhunen",
+          "Terhi Maczulskij"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "PDF",
+            "url": "https://ossitahvonen.github.io/debt_burden_etla_WP.pdf"
+          }
+        ]
+      },
+      {
+        "title": "The Short- and Long-Run Consequences of Parental Violence Against Children",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Pedro Carneiro"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "PDF",
+            "url": "https://ossitahvonen.github.io/consequences_of_violence.pdf"
+          }
+        ]
+      },
+      {
+        "title": "Price, Take-up, and Returns to Publicly Subsidized Long-Term Psychotherapy: Evidence from Finland",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Torsten Santavirta"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Debt Enforcement and Labor Supply",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Ohto Kanninen",
+          "Hannu Karhunen",
+          "Terhi Maczulskij",
+          "Terhi Ravaska"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Health \"Shocks\"",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Martin Halla",
+          "Henri Salokangas"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Nurses, Mental Health, and Well-being in the Family",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Jiangnan Liao"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Health and financial distress in a welfare state",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      }
+    ]
+  },
   "education": [
-    {"institution": "Example University", "studyType": "PhD", "area": "Economics", "endDate": "Expected 2027"},
-    {"institution": "University of Somewhere", "studyType": "MSc", "area": "Economics", "endDate": "2021"},
-    {"institution": "College of Elsewhere", "studyType": "BA", "area": "Economics and Mathematics", "endDate": "2019"}],
+    {
+      "institution": "University of Helsinki – Helsinki Graduate School of Economics",
+      "studyType": "Ph.D. in Economics (Doctor of Social Sciences)",
+      "area": "Economics",
+      "endDate": "2027 (expected)"
+    },
+    {
+      "institution": "University of Helsinki – Helsinki Graduate School of Economics",
+      "studyType": "Master of Social Sciences",
+      "area": "Economics, Research Track",
+      "endDate": "2021"
+    },
+    {
+      "institution": "University of Helsinki – Faculty of Social Sciences",
+      "studyType": "Bachelor of Social Sciences",
+      "area": "Economics",
+      "endDate": "2019"
+    }
+  ],
   "teaching": [
-    {"course": "Econometrics", "role": "Teaching assistant", "institution": "Example University", "term": "Fall 2025"},
-    {"course": "Labor Economics", "role": "Instructor", "institution": "Example University", "term": "Summer 2025"},
-    {"course": "Principles of Microeconomics", "role": "Teaching assistant", "institution": "Example University", "term": "2023-2024"}],
+    {
+      "course": "Advanced Econometrics II (PhD level)",
+      "role": "Teaching Assistant",
+      "institution": "University of Helsinki",
+      "term": "Fall 2025"
+    },
+    {
+      "course": "Advanced Econometrics II (PhD level)",
+      "role": "Teaching Assistant",
+      "institution": "University of Helsinki",
+      "term": "Fall 2024"
+    },
+    {
+      "course": "Microeconomics (undergraduate level)",
+      "role": "Teaching Assistant",
+      "institution": "University of Helsinki",
+      "term": "Fall 2022"
+    }
+  ],
   "awards": [
-    {"title": "Dissertation Fellowship", "awarder": "Example University", "date": "2026"},
-    {"title": "Best Third-Year Paper", "awarder": "Department of Economics", "date": "2025"},
-    {"title": "Graduate Teaching Award", "awarder": "Example University", "date": "2024"}],
+    {
+      "title": "Finalist, Kanter Award (for Gender Inequality Reinforced, Demography)",
+      "awarder": "Kanter Award",
+      "date": ""
+    },
+    {
+      "title": "Palkansaajasäätiö grant for data expenses",
+      "awarder": "Palkansaajasäätiö",
+      "date": "2024"
+    },
+    {
+      "title": "Stone Center grant, £12,000 (with Pedro Carneiro)",
+      "awarder": "Stone Center",
+      "date": "2024"
+    },
+    {
+      "title": "Liikesivistysrahasto grant for data expenses, €12,000",
+      "awarder": "Liikesivistysrahasto",
+      "date": "2023"
+    },
+    {
+      "title": "Yrjö Jahnsson Grant for data expenses, €26,000 (with Torsten Santavirta)",
+      "awarder": "Yrjö Jahnsson Foundation",
+      "date": "2023"
+    },
+    {
+      "title": "Yrjö Jahnsson Grant for research visit, €11,500",
+      "awarder": "Yrjö Jahnsson Foundation",
+      "date": "2022"
+    },
+    {
+      "title": "Yrjö Jahnsson Grant for second year graduate studies, €25,000",
+      "awarder": "Yrjö Jahnsson Foundation",
+      "date": "2022"
+    },
+    {
+      "title": "Yrjö Jahnsson Grant for data expenses, Effects of health problems on financial distress, €3,000",
+      "awarder": "Yrjö Jahnsson Foundation",
+      "date": "2021"
+    },
+    {
+      "title": "Yrjö Jahnsson Grant for first year graduate studies, €25,000",
+      "awarder": "Yrjö Jahnsson Foundation",
+      "date": "2021"
+    },
+    {
+      "title": "Young Birdwatcher of the Year",
+      "awarder": "Birdlife Finland",
+      "date": "2014"
+    },
+    {
+      "title": "Valedictorian of the Naval Reserve Officer Course",
+      "awarder": "Finnish Navy",
+      "date": "2018"
+    }
+  ],
   "talks": [
-    {"event": "Annual Meeting of the Labor Economists Association", "date": "2026"},
-    {"event": "Midwest Economics Conference", "date": "2025"},
-    {"event": "Applied Microeconomics Seminar, Example University", "date": "2025"}],
+    {
+      "event": "Helsinki GSE PhD Seminar, Helsinki GSE PhD Workshop, Finnish Economic Association Annual Meeting, Helsinki Economics of Education Workshop (HEEW), Helsinki GSE Lunch seminar",
+      "date": "2026"
+    },
+    {
+      "event": "Frisch Center workshop on marginalized adolescents (Oslo), NEWER Workshop (Umeå), INVEST workshop, Helsinki GSE PhD Seminar, INVEST conference, Helsinki GSE PhD Workshop",
+      "date": "2025"
+    },
+    {
+      "event": "Helsinki GSE PhD Seminar, Dondena-Cornell Gathering, Helsinki GSE PhD Workshop",
+      "date": "2024"
+    },
+    {
+      "event": "Helsinki GSE PhD Seminar, Helsinki GSE PhD Workshop, Nordic Economics of Education PhD Workshop, University College London PhD Seminar, Finnish Economic Association Annual Meeting",
+      "date": "2023"
+    },
+    {
+      "event": "Helsinki GSE PhD Workshop",
+      "date": "2022"
+    },
+    {
+      "event": "THL Group seminar, ETLA Seminar, Labore Seminar",
+      "date": "2021"
+    }
+  ],
   "references": [
-    {"name": "Prof. Dana Whitfield", "title": "Professor of Economics", "institution": "Example University", "email": "dana.whitfield@example.edu"},
-    {"name": "Prof. Chris Moreno", "title": "Associate Professor", "institution": "Example University", "email": "chris.moreno@example.edu"},
-    {"name": "Prof. Priya Nair", "title": "Professor of Economics", "institution": "University of Somewhere", "email": "priya.nair@example.edu"}],
-  "meta": {"cvtogit": {"theme": "classic", "sectionOrder": ["research", "education", "teaching", "awards", "talks", "references"], "hiddenSections": [], "showEmail": true, "showBadge": true}}
+    {
+      "name": "Torsten Santavirta",
+      "title": "Associate Professor, Institute for Housing and Urban Research, Uppsala University",
+      "institution": "Uppsala University",
+      "email": "torsten.santavirta@ibf.uu.se"
+    },
+    {
+      "name": "Roope Uusitalo",
+      "title": "Professor of Economics, University of Helsinki",
+      "institution": "University of Helsinki",
+      "email": "roope.uusitalo@helsinki.fi"
+    },
+    {
+      "name": "Pedro Carneiro",
+      "title": "Professor of Economics, University College London",
+      "institution": "University College London",
+      "email": "p.carneiro@ucl.ac.uk"
+    },
+    {
+      "name": "Martin Halla",
+      "title": "Professor of Economics, WU (Vienna University of Economics and Business)",
+      "institution": "WU (Vienna University of Economics and Business)",
+      "email": "mhalla@wu.ac.at"
+    }
+  ],
+  "meta": {
+    "cvtogit": {
+      "sectionOrder": [
+        "research",
+        "education",
+        "teaching",
+        "awards",
+        "talks",
+        "references"
+      ],
+      "hiddenSections": [
+        "references"
+      ],
+      "showEmail": true,
+      "showBadge": true,
+      "theme": "classic"
+    }
+  }
 }
