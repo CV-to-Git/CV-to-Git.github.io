@@ -1,6 +1,6 @@
 {
   "basics": {
-    "name": "Ossi Tahvonen",
+    "name": "Ossi Tahvone",
     "label": "Ph.D. Candidate in Economics, University of Helsinki",
     "affiliation": "University of Helsinki – Helsinki Graduate School of Economics",
     "email": "ossi.tahvonen@helsinki.fi",
@@ -307,7 +307,7 @@
       ],
       "showEmail": true,
       "showBadge": true,
-      "theme": "classic"
+      "theme": "signal"
     }
   }
 }
