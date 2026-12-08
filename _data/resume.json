@@ -1,37 +1,242 @@
 {
-  "basics": {"name": "Alex Rivera", "label": "PhD Candidate in Economics", "affiliation": "Example University", "email": "alex.rivera@example.edu", "location": "Department of Economics, Example City", "image": "assets/photo.svg",
-    "summary": "I am an applied microeconomist studying how labor markets respond to public policy, using administrative data. I am on the 2026-27 job market.",
-    "cvUrl": "files/cv.pdf",
-    "profiles": [{"network": "Google Scholar", "url": "https://scholar.google.com"}, {"network": "SSRN", "url": "https://ssrn.com"}, {"network": "ORCID", "url": "https://orcid.org"}]},
+  "basics": {
+    "name": "Camila Reyes Ortega",
+    "label": "PhD Candidate in Economics",
+    "affiliation": "Department of Economics, Northbridge University",
+    "email": "camila.reyes@example.edu",
+    "location": "Northbridge, USA",
+    "summary": "",
+    "cvUrl": "",
+    "profiles": []
+  },
   "research": {
-    "interests": ["Labor economics", "Public economics", "Applied econometrics"],
-    "featured": {"label": "Job market paper", "title": "Minimum Wages, Monitoring and the Quality of Matches", "coauthors": [],
-      "abstract": "I study how a large minimum wage increase changes who gets hired and how long matches last. Using linked employer-employee records, I find that firms hire fewer but more productive workers, and that separations fall among incumbents. A search model with monitoring costs rationalizes these patterns and implies modest welfare gains for low-wage workers.",
-      "links": [{"label": "PDF", "url": "files/jmp.pdf"}, {"label": "Slides", "url": "files/slides.pdf"}, {"label": "Online appendix", "url": "files/appendix.pdf"}]},
+    "interests": [
+      "Development economics",
+      "labor economics",
+      "applied microeconomics",
+      "rural infrastructure"
+    ],
+    "featured": {
+      "label": "Job market paper",
+      "title": "Roads to Markets: Rural Connectivity and Household Income in the Andes",
+      "coauthors": [],
+      "abstract": "I study how new rural roads change what households earn and where they sell. Using a staggered road program across 212 villages and household panel data, I find that connection raises household income by 14% within four years, mostly through higher farm-gate prices and new off-farm work. Gains are smaller where traders already had market power.",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://example.org/reyes-roads-to-markets"
+        }
+      ]
+    },
     "papers": [
-      {"title": "Training Subsidies and Job Mobility", "status": "Working paper", "venue": "", "year": "2026", "coauthors": ["Jordan Lee", "Sam Okafor"], "abstract": "We evaluate a workforce training subsidy using a staggered rollout across regions. Participants move to higher-paying firms within two years.", "links": [{"label": "PDF", "url": "files/training.pdf"}]},
-      {"title": "Commuting Costs and Labor Supply", "status": "Published", "venue": "Journal of Labor Economics", "year": "2025", "coauthors": ["Jordan Lee"], "abstract": "", "links": [{"label": "Journal", "url": "https://example.org/jole"}]},
-      {"title": "Firm Wage Premia After Automation", "status": "Work in progress", "venue": "", "year": "", "coauthors": [], "abstract": "", "links": []}
-    ]},
+      {
+        "title": "Cash Transfers and Local Prices",
+        "status": "Under review",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Jordan Ellis",
+          "Mei Tanaka"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://example.org/reyes-cash-prices"
+          }
+        ]
+      },
+      {
+        "title": "Migration, Remittances and Schooling in Highland Households",
+        "status": "Revise and resubmit",
+        "venue": "",
+        "year": "",
+        "coauthors": [
+          "Luis Andrade"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Do Farm Cooperatives Raise Wages?",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Mobile Money and Household Savings in Ecuador",
+        "status": "Published",
+        "venue": "Journal of Development Studies",
+        "year": "2024",
+        "coauthors": [
+          "Luis Andrade"
+        ],
+        "abstract": "",
+        "links": [
+          {
+            "label": "Paper",
+            "url": "https://example.org/reyes-mobile-money"
+          }
+        ]
+      },
+      {
+        "title": "Measuring Rural Market Access with Satellite Data",
+        "status": "Published",
+        "venue": "Economics Letters",
+        "year": "2023",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      }
+    ]
+  },
   "education": [
-    {"institution": "Example University", "studyType": "PhD", "area": "Economics", "endDate": "Expected 2027"},
-    {"institution": "University of Somewhere", "studyType": "MSc", "area": "Economics", "endDate": "2021"},
-    {"institution": "College of Elsewhere", "studyType": "BA", "area": "Economics and Mathematics", "endDate": "2019"}],
+    {
+      "institution": "Northbridge University",
+      "studyType": "PhD",
+      "area": "Economics",
+      "endDate": "2027 (expected)"
+    },
+    {
+      "institution": "Universidad Andina",
+      "studyType": "MSc",
+      "area": "Economics",
+      "endDate": "2021"
+    },
+    {
+      "institution": "Universidad Andina",
+      "studyType": "BA",
+      "area": "Economics",
+      "endDate": "2018"
+    }
+  ],
   "teaching": [
-    {"course": "Econometrics", "role": "Teaching assistant", "institution": "Example University", "term": "Fall 2025"},
-    {"course": "Labor Economics", "role": "Instructor", "institution": "Example University", "term": "Summer 2025"},
-    {"course": "Principles of Microeconomics", "role": "Teaching assistant", "institution": "Example University", "term": "2023-2024"}],
+    {
+      "course": "Principles of Microeconomics",
+      "role": "Instructor",
+      "institution": "Northbridge University",
+      "term": "Summer 2025"
+    },
+    {
+      "course": "Econometrics I and II",
+      "role": "Teaching Assistant",
+      "institution": "Northbridge University",
+      "term": "2023 - 2025"
+    },
+    {
+      "course": "Development Economics",
+      "role": "Teaching Assistant",
+      "institution": "Northbridge University",
+      "term": "2023"
+    }
+  ],
   "awards": [
-    {"title": "Dissertation Fellowship", "awarder": "Example University", "date": "2026"},
-    {"title": "Best Third-Year Paper", "awarder": "Department of Economics", "date": "2025"},
-    {"title": "Graduate Teaching Award", "awarder": "Example University", "date": "2024"}],
+    {
+      "title": "Dissertation Fellowship",
+      "awarder": "Northbridge University",
+      "date": "2026"
+    },
+    {
+      "title": "Research Grant, Center for Rural Development (USD 18,000)",
+      "awarder": "Center for Rural Development",
+      "date": "2025"
+    },
+    {
+      "title": "Best Student Paper Award, Latin American Meeting of Economists",
+      "awarder": "Latin American Meeting of Economists",
+      "date": "2024"
+    }
+  ],
   "talks": [
-    {"event": "Annual Meeting of the Labor Economists Association", "date": "2026"},
-    {"event": "Midwest Economics Conference", "date": "2025"},
-    {"event": "Applied Microeconomics Seminar, Example University", "date": "2025"}],
+    {
+      "event": "Annual Meeting of the Development Economics Association, Lisbon",
+      "date": "2026"
+    },
+    {
+      "event": "Latin American Meeting of Economists, Bogota",
+      "date": "2024"
+    },
+    {
+      "event": "Northbridge Development Workshop, Northbridge",
+      "date": "2024 and 2025"
+    }
+  ],
   "references": [
-    {"name": "Prof. Dana Whitfield", "title": "Professor of Economics", "institution": "Example University", "email": "dana.whitfield@example.edu"},
-    {"name": "Prof. Chris Moreno", "title": "Associate Professor", "institution": "Example University", "email": "chris.moreno@example.edu"},
-    {"name": "Prof. Priya Nair", "title": "Professor of Economics", "institution": "University of Somewhere", "email": "priya.nair@example.edu"}],
-  "meta": {"cvtogit": {"theme": "classic", "sectionOrder": ["research", "education", "teaching", "awards", "talks", "references"], "hiddenSections": [], "showEmail": true, "showBadge": true}}
+    {
+      "name": "Prof. Jordan Ellis",
+      "title": "",
+      "institution": "Northbridge University",
+      "email": "jordan.ellis@example.edu"
+    },
+    {
+      "name": "Prof. Mei Tanaka",
+      "title": "",
+      "institution": "Northbridge University",
+      "email": "mei.tanaka@example.edu"
+    },
+    {
+      "name": "Prof. Daniel Okafor",
+      "title": "",
+      "institution": "Universidad Andina",
+      "email": "daniel.okafor@example.edu"
+    }
+  ],
+  "extra": [
+    {
+      "id": "x1",
+      "title": "Professional experience",
+      "items": [
+        {
+          "title": "Research Analyst",
+          "detail": "Regional Development Bank",
+          "date": "2018 - 2019"
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "title": "Languages",
+      "items": [
+        {
+          "title": "Spanish",
+          "detail": "native",
+          "date": ""
+        },
+        {
+          "title": "English",
+          "detail": "fluent",
+          "date": ""
+        },
+        {
+          "title": "Portuguese",
+          "detail": "intermediate",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "cvtogit": {
+      "sectionOrder": [
+        "research",
+        "education",
+        "teaching",
+        "awards",
+        "talks",
+        "x1",
+        "x2",
+        "references"
+      ],
+      "hiddenSections": [
+        "references"
+      ],
+      "showEmail": true,
+      "showBadge": true,
+      "theme": "classic",
+      "lang": "en"
+    }
+  }
 }
