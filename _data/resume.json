@@ -1,37 +1,37 @@
 {
   "basics": {
     "name": "Camila Reyes Ortega",
-    "label": "PhD Candidate in Economics",
-    "affiliation": "Department of Economics, Northbridge University",
+    "label": "Candidata a doctora en Economía",
+    "affiliation": "Departamento de Economía, Universidad de Northbridge",
     "email": "camila.reyes@example.edu",
-    "location": "Northbridge, USA",
+    "location": "Northbridge, EE. UU.",
     "summary": "",
     "cvUrl": "",
     "profiles": []
   },
   "research": {
     "interests": [
-      "Development economics",
-      "labor economics",
-      "applied microeconomics",
-      "rural infrastructure"
+      "Economía del desarrollo",
+      "economía laboral",
+      "microeconomía aplicada",
+      "infraestructura rural"
     ],
     "featured": {
-      "label": "Job market paper",
-      "title": "Roads to Markets: Rural Connectivity and Household Income in the Andes",
+      "label": "Artículo principal",
+      "title": "Caminos a los mercados: conectividad rural e ingresos de los hogares en los Andes",
       "coauthors": [],
-      "abstract": "I study how new rural roads change what households earn and where they sell. Using a staggered road program across 212 villages and household panel data, I find that connection raises household income by 14% within four years, mostly through higher farm-gate prices and new off-farm work. Gains are smaller where traders already had market power.",
+      "abstract": "Estudio cómo los nuevos caminos rurales cambian lo que ganan los hogares y dónde venden. Con un programa de caminos escalonado en 212 comunidades y datos de panel de hogares, encuentro que la conexión aumenta el ingreso del hogar en un 14% en cuatro años, sobre todo por mejores precios en finca y nuevo trabajo fuera de la finca. Los beneficios son menores donde los comerciantes ya tenían poder de mercado.",
       "links": [
         {
-          "label": "Paper",
+          "label": "Enlace",
           "url": "https://example.org/reyes-roads-to-markets"
         }
       ]
     },
     "papers": [
       {
-        "title": "Cash Transfers and Local Prices",
-        "status": "Under review",
+        "title": "Transferencias monetarias y precios locales",
+        "status": "En revisión",
         "venue": "",
         "year": "",
         "coauthors": [
@@ -41,14 +41,14 @@
         "abstract": "",
         "links": [
           {
-            "label": "Paper",
+            "label": "Enlace",
             "url": "https://example.org/reyes-cash-prices"
           }
         ]
       },
       {
-        "title": "Migration, Remittances and Schooling in Highland Households",
-        "status": "Revise and resubmit",
+        "title": "Migración, remesas y escolaridad en hogares de la sierra",
+        "status": "Revisar y reenviar",
         "venue": "",
         "year": "",
         "coauthors": [
@@ -58,8 +58,8 @@
         "links": []
       },
       {
-        "title": "Do Farm Cooperatives Raise Wages?",
-        "status": "Work in progress",
+        "title": "¿Las cooperativas agrícolas aumentan los salarios?",
+        "status": "En desarrollo",
         "venue": "",
         "year": "",
         "coauthors": [],
@@ -67,9 +67,9 @@
         "links": []
       },
       {
-        "title": "Mobile Money and Household Savings in Ecuador",
+        "title": "Dinero móvil y ahorro de los hogares en Ecuador",
         "status": "Published",
-        "venue": "Journal of Development Studies",
+        "venue": "Journal of Development Studies, 2024, 61(3), 412-437",
         "year": "2024",
         "coauthors": [
           "Luis Andrade"
@@ -77,15 +77,15 @@
         "abstract": "",
         "links": [
           {
-            "label": "Paper",
+            "label": "Enlace",
             "url": "https://example.org/reyes-mobile-money"
           }
         ]
       },
       {
-        "title": "Measuring Rural Market Access with Satellite Data",
+        "title": "Medición del acceso a mercados rurales con datos satelitales",
         "status": "Published",
-        "venue": "Economics Letters",
+        "venue": "Economics Letters, 2023, 223, 110981",
         "year": "2023",
         "coauthors": [],
         "abstract": "",
@@ -95,86 +95,86 @@
   },
   "education": [
     {
-      "institution": "Northbridge University",
-      "studyType": "PhD",
-      "area": "Economics",
-      "endDate": "2027 (expected)"
+      "institution": "Universidad de Northbridge",
+      "studyType": "Doctorado",
+      "area": "Economía. Director: Prof. Jordan Ellis. Comité: Prof. Mei Tanaka, Prof. Daniel Okafor.",
+      "endDate": "2022 - 2027 (previsto)"
     },
     {
       "institution": "Universidad Andina",
-      "studyType": "MSc",
-      "area": "Economics",
-      "endDate": "2021"
+      "studyType": "Maestría",
+      "area": "Economía. Graduada con distinción.",
+      "endDate": "2019 - 2021"
     },
     {
       "institution": "Universidad Andina",
-      "studyType": "BA",
-      "area": "Economics",
-      "endDate": "2018"
+      "studyType": "Licenciatura",
+      "area": "Economía. Tesis sobre mercados laborales informales.",
+      "endDate": "2014 - 2018"
     }
   ],
   "teaching": [
     {
-      "course": "Principles of Microeconomics",
-      "role": "Instructor",
-      "institution": "Northbridge University",
-      "term": "Summer 2025"
+      "course": "Principios de Microeconomía (verano)",
+      "role": "Profesora. Evaluación del curso: 4,7 / 5.",
+      "institution": "Universidad de Northbridge",
+      "term": "2025"
     },
     {
-      "course": "Econometrics I and II",
-      "role": "Teaching Assistant",
-      "institution": "Northbridge University",
+      "course": "Econometría I y II",
+      "role": "Ayudante de cátedra",
+      "institution": "Universidad de Northbridge",
       "term": "2023 - 2025"
     },
     {
-      "course": "Development Economics",
-      "role": "Teaching Assistant",
-      "institution": "Northbridge University",
+      "course": "Economía del Desarrollo",
+      "role": "Ayudante de cátedra",
+      "institution": "Universidad de Northbridge",
       "term": "2023"
     }
   ],
   "awards": [
     {
-      "title": "Dissertation Fellowship",
-      "awarder": "Northbridge University",
+      "title": "Beca de finalización de tesis",
+      "awarder": "Universidad de Northbridge",
       "date": "2026"
     },
     {
-      "title": "Research Grant, Center for Rural Development (USD 18,000)",
-      "awarder": "Center for Rural Development",
+      "title": "Fondo de investigación, Centro de Desarrollo Rural (USD 18.000)",
+      "awarder": "Centro de Desarrollo Rural",
       "date": "2025"
     },
     {
-      "title": "Best Student Paper Award, Latin American Meeting of Economists",
-      "awarder": "Latin American Meeting of Economists",
+      "title": "Premio al mejor artículo estudiantil",
+      "awarder": "Encuentro Latinoamericano de Economistas",
       "date": "2024"
     }
   ],
   "talks": [
     {
-      "event": "Annual Meeting of the Development Economics Association, Lisbon",
+      "event": "Reunión anual de la Asociación de Economía del Desarrollo, Lisboa",
       "date": "2026"
     },
     {
-      "event": "Latin American Meeting of Economists, Bogota",
+      "event": "Encuentro Latinoamericano de Economistas, Bogotá",
       "date": "2024"
     },
     {
-      "event": "Northbridge Development Workshop, Northbridge",
-      "date": "2024 and 2025"
+      "event": "Taller de Desarrollo de Northbridge, Northbridge",
+      "date": "2024 y 2025"
     }
   ],
   "references": [
     {
       "name": "Prof. Jordan Ellis",
       "title": "",
-      "institution": "Northbridge University",
+      "institution": "Universidad de Northbridge",
       "email": "jordan.ellis@example.edu"
     },
     {
       "name": "Prof. Mei Tanaka",
       "title": "",
-      "institution": "Northbridge University",
+      "institution": "Universidad de Northbridge",
       "email": "mei.tanaka@example.edu"
     },
     {
@@ -187,32 +187,32 @@
   "extra": [
     {
       "id": "x1",
-      "title": "Professional experience",
+      "title": "Experiencia profesional",
       "items": [
         {
-          "title": "Research Analyst",
-          "detail": "Regional Development Bank",
+          "title": "Analista de investigación",
+          "detail": "Banco Regional de Desarrollo. Construí bases de datos de encuestas de hogares y evalué dos programas de crédito rural.",
           "date": "2018 - 2019"
         }
       ]
     },
     {
       "id": "x2",
-      "title": "Languages",
+      "title": "Idiomas",
       "items": [
         {
-          "title": "Spanish",
-          "detail": "native",
+          "title": "Español",
+          "detail": "Nativo",
           "date": ""
         },
         {
-          "title": "English",
-          "detail": "fluent",
+          "title": "Inglés",
+          "detail": "Fluido",
           "date": ""
         },
         {
-          "title": "Portuguese",
-          "detail": "intermediate",
+          "title": "Portugués",
+          "detail": "Intermedio",
           "date": ""
         }
       ]
@@ -236,7 +236,7 @@
       "showEmail": true,
       "showBadge": true,
       "theme": "classic",
-      "lang": "en"
+      "lang": "es"
     }
   }
 }
