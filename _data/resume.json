@@ -1,37 +1,381 @@
 {
-  "basics": {"name": "Alex Rivera", "label": "PhD Candidate in Economics", "affiliation": "Example University", "email": "alex.rivera@example.edu", "location": "Department of Economics, Example City", "image": "assets/photo.svg",
-    "summary": "I am an applied microeconomist studying how labor markets respond to public policy, using administrative data. I am on the 2026-27 job market.",
-    "cvUrl": "files/cv.pdf",
-    "profiles": [{"network": "Google Scholar", "url": "https://scholar.google.com"}, {"network": "SSRN", "url": "https://ssrn.com"}, {"network": "ORCID", "url": "https://orcid.org"}]},
+  "basics": {
+    "name": "Jinpeng Shi",
+    "label": "Ph.D. Candidate in Economics",
+    "affiliation": "George Mason University",
+    "email": "jshi23@gmu.edu",
+    "location": "Fairfax, VA",
+    "summary": "I am a Ph.D. candidate in Economics at George Mason University, expected in 2027. I study labor economics, applied microeconomics, applied econometrics and the economics of AI, with a focus on how technological change shapes intergenerational mobility. My job market paper, \"Returns to Skills, Technological Change, and Intergenerational Mobility,\" links PSID parents and children to DOT and O*NET skill descriptors.",
+    "cvUrl": "",
+    "profiles": [
+      {
+        "network": "Website",
+        "url": "https://jinpengshi.github.io/"
+      }
+    ]
+  },
   "research": {
-    "interests": ["Labor economics", "Public economics", "Applied econometrics"],
-    "featured": {"label": "Job market paper", "title": "Minimum Wages, Monitoring and the Quality of Matches", "coauthors": [],
-      "abstract": "I study how a large minimum wage increase changes who gets hired and how long matches last. Using linked employer-employee records, I find that firms hire fewer but more productive workers, and that separations fall among incumbents. A search model with monitoring costs rationalizes these patterns and implies modest welfare gains for low-wage workers.",
-      "links": [{"label": "PDF", "url": "files/jmp.pdf"}, {"label": "Slides", "url": "files/slides.pdf"}, {"label": "Online appendix", "url": "files/appendix.pdf"}]},
+    "interests": [
+      "Labor Economics",
+      "Applied Microeconomics",
+      "Applied Econometrics",
+      "Economics of AI"
+    ],
+    "featured": {
+      "label": "Job Market Paper",
+      "title": "Returns to Skills, Technological Change, and Intergenerational Mobility",
+      "coauthors": [],
+      "abstract": "Skill-biased technological change has sharply raised the labor market return to cognitive skills, yet U.S. intergenerational income persistence has remained largely unchanged. To explain this divergence, I link parents and children in the Panel Study of Income Dynamics (PSID) to historical Dictionary of Occupational Titles (DOT) and O*NET skill descriptors from 1965 to 2023. Decomposing the intergenerational elasticity of income (IGE) across the 1950s–1980s birth cohorts, I show that cognitive requirements account for the largest skill-based share of persistence. However, a 65 percent rise in cognitive returns was neutralized by a 36 percent decline in the parental-income gradient of cognitive job sorting. Incorporating time-varying occupational profiles reveals that within-occupation task upgrading contributes virtually zero to income persistence because cross-occupation cognitive hierarchies remain stable over time. Furthermore, holding parental starting positions fixed eliminates the apparent post-war decline in upward occupational mobility, yet stark class gaps in reaching top cognitive jobs persist. Thus, while technological change widens cross-sectional inequality through rising skill premia and within-job task evolution, shifting intergenerational mobility requires moving out of parental occupations and expanding access to high-skill work.",
+      "links": []
+    },
     "papers": [
-      {"title": "Training Subsidies and Job Mobility", "status": "Working paper", "venue": "", "year": "2026", "coauthors": ["Jordan Lee", "Sam Okafor"], "abstract": "We evaluate a workforce training subsidy using a staggered rollout across regions. Participants move to higher-paying firms within two years.", "links": [{"label": "PDF", "url": "files/training.pdf"}]},
-      {"title": "Commuting Costs and Labor Supply", "status": "Published", "venue": "Journal of Labor Economics", "year": "2025", "coauthors": ["Jordan Lee"], "abstract": "", "links": [{"label": "Journal", "url": "https://example.org/jole"}]},
-      {"title": "Firm Wage Premia After Automation", "status": "Work in progress", "venue": "", "year": "", "coauthors": [], "abstract": "", "links": []}
-    ]},
+      {
+        "title": "When District Attorneys Decide: Election Cycles and Prosecuting Behaviors",
+        "status": "Working paper",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "A Theory of Intergenerational Mobility: Heterogeneous Returns and Social Capital",
+        "status": "Working paper",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Innovation In Product Iteration",
+        "status": "Working paper",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Intergenerational Mobility Accounting Over A Century",
+        "status": "Working paper",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Returns To Skills, Artificial Intelligence, And The Future Of Intergenerational Mobility",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "On The Monotonicity of Mendelian Randomization",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Cognitive Hysteresis: Separating Deliberation Barriers From Switching Costs In Dynamic Choice",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Publishing Via Networking",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Children As Risky Assets",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Learning From Randomness: The Mechanics and Identification of Non-shared Environment",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Uniformly Fast And Efficient Optimization In Genome-wide Association Studies",
+        "status": "Work in progress",
+        "venue": "",
+        "year": "",
+        "coauthors": [],
+        "abstract": "",
+        "links": []
+      }
+    ]
+  },
   "education": [
-    {"institution": "Example University", "studyType": "PhD", "area": "Economics", "endDate": "Expected 2027"},
-    {"institution": "University of Somewhere", "studyType": "MSc", "area": "Economics", "endDate": "2021"},
-    {"institution": "College of Elsewhere", "studyType": "BA", "area": "Economics and Mathematics", "endDate": "2019"}],
+    {
+      "institution": "George Mason University",
+      "studyType": "Doctorate",
+      "area": "Ph.D. in Economics",
+      "endDate": "2027 (Expected)"
+    },
+    {
+      "institution": "University of Barcelona",
+      "studyType": "Master",
+      "area": "M.Sc. in Economics",
+      "endDate": "2021"
+    },
+    {
+      "institution": "University of Copenhagen",
+      "studyType": "Exchange",
+      "area": "Erasmus Exchange",
+      "endDate": "2020 – 2021"
+    },
+    {
+      "institution": "Jilin University of Finance and Economics",
+      "studyType": "Bachelor",
+      "area": "B.Sc. in Economics",
+      "endDate": "2017"
+    }
+  ],
   "teaching": [
-    {"course": "Econometrics", "role": "Teaching assistant", "institution": "Example University", "term": "Fall 2025"},
-    {"course": "Labor Economics", "role": "Instructor", "institution": "Example University", "term": "Summer 2025"},
-    {"course": "Principles of Microeconomics", "role": "Teaching assistant", "institution": "Example University", "term": "2023-2024"}],
+    {
+      "course": "Econ 309 Economic Problems and Public Policies (Online & In Person)",
+      "role": "Instructor",
+      "institution": "George Mason University",
+      "term": "Summer 2025, Fall 2026"
+    },
+    {
+      "course": "PhD Math Camp (Online)",
+      "role": "Instructor",
+      "institution": "George Mason University",
+      "term": "Summer 2025"
+    },
+    {
+      "course": "Econ 309 Economic Problems and Public Policies",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Spring 2026"
+    },
+    {
+      "course": "Econ 104 Macroeconomic Principles (In Person & Online)",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Fall 2025, Spring 2026"
+    },
+    {
+      "course": "Econ 103 Microeconomic Principles",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Fall 2025"
+    },
+    {
+      "course": "Econ 830 Mathematical Economics I (guest lecture on Math Econ)",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Fall 2025"
+    },
+    {
+      "course": "Econ 831 Mathematical Economics II (PhD Micro) (guest lecture on General Equilibrium)",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Spring 2024, 2025"
+    },
+    {
+      "course": "Econ 496/Econ 695 Economics and Biosocial Data (tutorials on Regression Basics, Instrumental Variable)",
+      "role": "Teaching Assistant",
+      "institution": "George Mason University",
+      "term": "Spring 2024"
+    }
+  ],
   "awards": [
-    {"title": "Dissertation Fellowship", "awarder": "Example University", "date": "2026"},
-    {"title": "Best Third-Year Paper", "awarder": "Department of Economics", "date": "2025"},
-    {"title": "Graduate Teaching Award", "awarder": "Example University", "date": "2024"}],
+    {
+      "title": "Richard Sutch Award",
+      "awarder": "Social Science History Association",
+      "date": "2026"
+    },
+    {
+      "title": "Graduate Lecturer",
+      "awarder": "Department of Economics, George Mason University",
+      "date": "2026"
+    },
+    {
+      "title": "Graduate Summer Research Assistantship",
+      "awarder": "Graduate Division, George Mason University",
+      "date": "2026"
+    },
+    {
+      "title": "Graduate Teaching Assistantship",
+      "awarder": "Department of Economics, George Mason University",
+      "date": "2025-2026"
+    },
+    {
+      "title": "Graduate Student Travel Fund",
+      "awarder": "George Mason University",
+      "date": "2025, 2026"
+    },
+    {
+      "title": "IHS Humane Studies Fellowship",
+      "awarder": "",
+      "date": "2024"
+    },
+    {
+      "title": "Graduate Research Assistantship, ICES",
+      "awarder": "George Mason University",
+      "date": "2021-2025"
+    },
+    {
+      "title": "Vice Rector Scholarship",
+      "awarder": "University of Barcelona",
+      "date": "2021"
+    },
+    {
+      "title": "Erasmus Scholarship",
+      "awarder": "University of Barcelona",
+      "date": "2020"
+    }
+  ],
   "talks": [
-    {"event": "Annual Meeting of the Labor Economists Association", "date": "2026"},
-    {"event": "Midwest Economics Conference", "date": "2025"},
-    {"event": "Applied Microeconomics Seminar, Example University", "date": "2025"}],
+    {
+      "event": "Mason Graduate Interdisciplinary Conference (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Washington Area Meeting of Economic Scientists (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Economic and Business History Society Annual Meeting (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Econometric Society North American Summer Meeting (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "International Conference on Empirical Economics (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Conference on Empirical Legal Studies (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Annual Meeting of the Social Science History Association (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Southern Economic Association Annual Meeting (scheduled)",
+      "date": "2026"
+    },
+    {
+      "event": "Aix-Marseille School of Economics Summer School",
+      "date": "2025"
+    }
+  ],
   "references": [
-    {"name": "Prof. Dana Whitfield", "title": "Professor of Economics", "institution": "Example University", "email": "dana.whitfield@example.edu"},
-    {"name": "Prof. Chris Moreno", "title": "Associate Professor", "institution": "Example University", "email": "chris.moreno@example.edu"},
-    {"name": "Prof. Priya Nair", "title": "Professor of Economics", "institution": "University of Somewhere", "email": "priya.nair@example.edu"}],
-  "meta": {"cvtogit": {"theme": "classic", "sectionOrder": ["research", "education", "teaching", "awards", "talks", "references"], "hiddenSections": [], "showEmail": true, "showBadge": true}}
+    {
+      "name": "Cesar Martinelli",
+      "title": "",
+      "institution": "Interdisciplinary Center for Economic Science, George Mason University",
+      "email": "cmarti33@gmu.edu"
+    },
+    {
+      "name": "Timothy Groseclose",
+      "title": "",
+      "institution": "Center for Study of Public Choice, George Mason University",
+      "email": "tgrosecl@gmu.edu"
+    },
+    {
+      "name": "Yijia Lu",
+      "title": "",
+      "institution": "Antonin Scalia Law School, George Mason University",
+      "email": "ylu25@gmu.edu"
+    },
+    {
+      "name": "Cauê Dobbin",
+      "title": "",
+      "institution": "Department of Economics, Georgetown University",
+      "email": "Caue.Dobbin@georgetown.edu"
+    }
+  ],
+  "extra": [
+    {
+      "id": "x1",
+      "title": "Skills",
+      "items": [
+        {
+          "title": "Programming",
+          "detail": "Matlab, Python, R, Stata, HTML/CSS, JavaScript, SQL",
+          "date": ""
+        }
+      ]
+    },
+    {
+      "id": "x2",
+      "title": "Languages",
+      "items": [
+        {
+          "title": "Chinese",
+          "detail": "Native",
+          "date": ""
+        },
+        {
+          "title": "English",
+          "detail": "Fluent",
+          "date": ""
+        },
+        {
+          "title": "Spanish",
+          "detail": "Beginner",
+          "date": ""
+        },
+        {
+          "title": "Portuguese",
+          "detail": "",
+          "date": ""
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "cvtogit": {
+      "sectionOrder": [
+        "research",
+        "education",
+        "teaching",
+        "awards",
+        "talks",
+        "x1",
+        "x2",
+        "references"
+      ],
+      "hiddenSections": [
+        "references"
+      ],
+      "showEmail": true,
+      "showBadge": true,
+      "theme": "classic",
+      "lang": "en",
+      "linkStyle": "icons"
+    }
+  }
 }
