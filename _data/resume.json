@@ -1,19 +1,21 @@
 {
   "basics": {
-    "name": "Rachel Widra",
-    "label": "PhD Student in Economics",
-    "affiliation": "University of Wisconsin-Madison",
-    "email": "rwidra@wisc.edu",
-    "location": "Madison, WI",
-    "summary": "I am Rachel Widra, a PhD student in Economics at the University of Wisconsin-Madison. I study labor economics, education economics and urban economics. My work-in-progress paper \"The Effects of Public School Locations on Parental Employment\" is one of several current projects, and I hold a Richard A. Meese Dissertation Fellowship.",
+    "name": "Camila Reyes Ortega",
+    "label": "PhD Candidate in Economics",
+    "affiliation": "Department of Economics, Northbridge University",
+    "email": "camila@example.edu",
+    "location": "Northbridge, USA",
+    "summary": "I am a PhD Candidate in Economics in the Department of Economics at Northbridge University. I study development economics, labor economics, household finance, rural infrastructure and program evaluation. I am completing a PhD in Economics at Northbridge University, where my work includes several papers on microfinance, rural roads and household outcomes.",
     "cvUrl": "",
     "profiles": []
   },
   "research": {
     "interests": [
-      "Labor Economics",
-      "Education Economics",
-      "Urban Economics"
+      "Development economics",
+      "Labor economics",
+      "Household finance",
+      "Rural infrastructure",
+      "Program evaluation"
     ],
     "featured": {
       "label": "Job market paper",
@@ -24,219 +26,418 @@
     },
     "papers": [
       {
-        "title": "The Effects of Public School Locations on Parental Employment",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
+        "title": "Microfinance and Women's Bargaining Power: in Highland Ecuador",
+        "status": "Published",
+        "venue": "Journal of Public Programs and Poverty",
+        "year": "2012",
+        "coauthors": [
+          "Ingrid Solberg",
+          "Daniel Okafor"
+        ],
+        "abstract": "Using administrative records matched to a household survey, we estimate effects on income, consumption and schooling. The results are robust to alternative control groups and to a wide range of placebo tests.",
+        "links": []
+      },
+      {
+        "title": "Rural Roads and Consumption Smoothing: in Southeast Asia",
+        "status": "Published",
+        "venue": "Review of Agricultural Markets",
+        "year": "2021",
+        "coauthors": [
+          "Jordan Ellis"
+        ],
+        "abstract": "A randomized trial across 160 communities shows meaningful gains in savings and investment. We discuss mechanisms, cost effectiveness and implications for program design.",
+        "links": []
+      },
+      {
+        "title": "Female Employment and Intergenerational Mobility in Sub-Saharan Africa",
+        "status": "Published",
+        "venue": "Economics of Education Letters",
+        "year": "2025",
+        "coauthors": [
+          "Rohan Mehta",
+          "Andres Paredes"
+        ],
+        "abstract": "We study how the program changed household outcomes using a difference-in-differences design with village and year fixed effects. Effects are concentrated among poorer households and persist for at least three years.",
+        "links": []
+      },
+      {
+        "title": "Crop Insurance and Household Income: in Bolivia",
+        "status": "Published",
+        "venue": "Regional Science and Development",
+        "year": "2015",
+        "coauthors": [
+          "Tomas Vidal",
+          "Daniel Okafor",
+          "Aisha Bello"
+        ],
         "abstract": "",
         "links": []
       },
       {
-        "title": "Wage Transparency Laws and Firms' Use of Labor Market Intermediaries",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Why Does Public Pre-K Crowd Out Private Child Care? Evidence on Market Conditions and Program Design from Wisconsin",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Private Well Water Treatment in Wisconsin: A Cost-Benefit Analysis",
-        "status": "Policy brief, La Follette School of Public Affairs Report",
-        "venue": "La Follette School of Public Affairs Report",
+        "title": "Trade Liberalization and Wage Inequality: Evidence from Administrative Data",
+        "status": "Published",
+        "venue": "Journal of Household Finance Studies",
         "year": "2024",
         "coauthors": [
-          "Caroline Riordan",
-          "Sammy Rothman",
-          "Al Schultz"
+          "Lucia Ferreira",
+          "Hana Kim"
         ],
         "abstract": "",
         "links": []
       },
       {
-        "title": "Boomerang Kids in the Pandemic: How High-Income Families Are Their Own Safety Net",
+        "title": "Female Employment and Food Security Evidence from Administrative Data",
         "status": "Published",
-        "venue": "Economic Commentary, Federal Reserve Bank of Cleveland, No. 2021-21",
-        "year": "2021",
+        "venue": "Annals of Labor Economics",
+        "year": "2023",
         "coauthors": [
-          "André Victor D. Luduvice"
+          "Elena Gruber",
+          "Daniel Okafor",
+          "Ahmed Rahman"
         ],
         "abstract": "",
         "links": []
       },
       {
-        "title": "What Held Back Employment during the Covid-19 Pandemic and Recovery?",
+        "title": "Fertilizer Subsidies and Household Income in Southeast Asia",
         "status": "Published",
-        "venue": "Economic Commentary, Federal Reserve Bank of Cleveland",
-        "year": "2021",
+        "venue": "Journal of Applied Rural Economics",
+        "year": "2020",
         "coauthors": [
-          "Mark Schweitzer"
+          "Elena Gruber"
+        ],
+        "abstract": "We study how the program changed household outcomes using a difference-in-differences design with village and year fixed effects. Effects are concentrated among poorer households and persist for at least three years.",
+        "links": []
+      },
+      {
+        "title": "Teacher Incentives and Farm Productivity: in Bolivia",
+        "status": "Published",
+        "venue": "Regional Science and Development",
+        "year": "2014",
+        "coauthors": [
+          "Andres Paredes",
+          "Jordan Ellis",
+          "Lucia Ferreira"
         ],
         "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Health Clinics and Wage Inequality: in Sub-Saharan Africa",
+        "status": "Published",
+        "venue": "Economics of Education Letters",
+        "year": "2024",
+        "coauthors": [
+          "Ingrid Solberg",
+          "Elena Gruber"
+        ],
+        "abstract": "Using administrative records matched to a household survey, we estimate effects on income, consumption and schooling. The results are robust to alternative control groups and to a wide range of placebo tests.",
+        "links": []
+      },
+      {
+        "title": "Teacher Incentives and Wage Inequality Evidence from a Natural Experiment",
+        "status": "Published",
+        "venue": "Empirical Microeconomics Review",
+        "year": "2021",
+        "coauthors": [
+          "Ahmed Rahman"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Teacher Incentives and Women's Bargaining Power: in the Andes",
+        "status": "Working paper",
+        "venue": "Development Policy Review Quarterly",
+        "year": "2013",
+        "coauthors": [
+          "Pablo Echeverria"
+        ],
+        "abstract": "A randomized trial across 160 communities shows meaningful gains in savings and investment. We discuss mechanisms, cost effectiveness and implications for program design.",
+        "links": []
+      },
+      {
+        "title": "Microfinance and Child Schooling in Rural Peru",
+        "status": "Working paper",
+        "venue": "Review of Agricultural Markets",
+        "year": "2013",
+        "coauthors": [
+          "Tomas Vidal",
+          "Clara Brandt",
+          "Aisha Bello"
+        ],
+        "abstract": "We study how the program changed household outcomes using a difference-in-differences design with village and year fixed effects. Effects are concentrated among poorer households and persist for at least three years.",
+        "links": []
+      },
+      {
+        "title": "Price Shocks and Food Security in Sub-Saharan Africa",
+        "status": "Working paper",
+        "venue": "Review of Agricultural Markets",
+        "year": "2008",
+        "coauthors": [
+          "Victor Mendoza"
+        ],
+        "abstract": "We study how the program changed household outcomes using a difference-in-differences design with village and year fixed effects. Effects are concentrated among poorer households and persist for at least three years.",
+        "links": []
+      },
+      {
+        "title": "School Construction and Household Income Evidence from Household Panels",
+        "status": "Working paper",
+        "venue": "Annals of Labor Economics",
+        "year": "2015",
+        "coauthors": [
+          "Elena Gruber",
+          "Clara Brandt",
+          "Pablo Echeverria"
+        ],
+        "abstract": "",
+        "links": []
+      },
+      {
+        "title": "Savings Groups and Migration Decisions Evidence from Administrative Data",
+        "status": "Working paper",
+        "venue": "Economics of Education Letters",
+        "year": "2008",
+        "coauthors": [],
+        "abstract": "We study how the program changed household outcomes using a difference-in-differences design with village and year fixed effects. Effects are concentrated among poorer households and persist for at least three years.",
         "links": []
       }
     ]
   },
   "education": [
     {
-      "institution": "University of Wisconsin - Madison",
-      "studyType": "PhD",
+      "institution": "Northbridge University",
+      "studyType": "PhD in Economics",
       "area": "Economics",
-      "endDate": "Present"
+      "endDate": "2010"
     },
     {
-      "institution": "University of Wisconsin - Madison",
-      "studyType": "MS",
+      "institution": "Universidad Andina",
+      "studyType": "MSc in Economics",
       "area": "Economics",
-      "endDate": "2025"
+      "endDate": "2004"
     },
     {
-      "institution": "University of Wisconsin - Madison",
-      "studyType": "BA",
-      "area": "Economics with a Mathematical Emphasis and English, Minor in Mathematics",
-      "endDate": "2019"
+      "institution": "Universidad Andina",
+      "studyType": "BA in Economics",
+      "area": "Economics",
+      "endDate": "2002"
     }
   ],
-  "teaching": [],
+  "teaching": [
+    {
+      "course": "Teaching Assistant, Econometrics II",
+      "role": "Teaching Assistant",
+      "institution": "Universidad del Sur",
+      "term": "2013"
+    },
+    {
+      "course": "Teaching Assistant, Econometrics I",
+      "role": "Teaching Assistant",
+      "institution": "Northbridge University",
+      "term": "2025"
+    },
+    {
+      "course": "Instructor, Labor Economics",
+      "role": "Instructor",
+      "institution": "Eastvale University",
+      "term": "2013"
+    },
+    {
+      "course": "Instructor, Development Economics",
+      "role": "Instructor",
+      "institution": "Universidad Andina",
+      "term": "2019"
+    },
+    {
+      "course": "Guest Lecturer, Applied Methods for Policy Evaluation",
+      "role": "Guest Lecturer",
+      "institution": "Eastvale University",
+      "term": "2026"
+    },
+    {
+      "course": "Instructor, Applied Methods for Policy Evaluation",
+      "role": "Instructor",
+      "institution": "Eastvale University",
+      "term": "2017"
+    },
+    {
+      "course": "Instructor, Econometrics II",
+      "role": "Instructor",
+      "institution": "Pacific Institute of Technology",
+      "term": "2020"
+    },
+    {
+      "course": "Instructor, Econometrics I",
+      "role": "Instructor",
+      "institution": "Lakeshore College",
+      "term": "2026"
+    }
+  ],
   "awards": [
     {
-      "title": "Richard A. Meese Dissertation Fellowship",
-      "awarder": "",
-      "date": "Spring 2027"
+      "title": "Dissertation Fellowship",
+      "awarder": "Foundation for Applied Economics",
+      "date": "2016"
     },
     {
-      "title": "Juli Plant Grainger Summer Research Scholarship",
-      "awarder": "",
-      "date": "2025, 2026"
-    },
-    {
-      "title": "Institute for Research on Poverty Graduate Research Fellow",
-      "awarder": "Institute for Research on Poverty",
+      "title": "Travel Grant (USD 129000)",
+      "awarder": "Northbridge University",
       "date": "2025"
     },
     {
-      "title": "Institute of Education Sciences (IES) Predoctoral Fellowship",
-      "awarder": "Institute of Education Sciences (IES)",
-      "date": "2023 – 2026"
+      "title": "Visiting Fellowship (USD 39000)",
+      "awarder": "Center for Rural Development",
+      "date": "2010"
     },
     {
-      "title": "Guy Black Memorial Fellowship",
-      "awarder": "",
-      "date": "2022"
+      "title": "Travel Grant (Selected from 210 applicants)",
+      "awarder": "Foundation for Applied Economics",
+      "date": "2016"
     },
     {
-      "title": "Ed Draminski Scholarship",
-      "awarder": "Department of Economics",
-      "date": "2018"
+      "title": "Travel Grant (USD 91000)",
+      "awarder": "Northbridge University",
+      "date": "2019"
+    },
+    {
+      "title": "Teaching Award",
+      "awarder": "Foundation for Applied Economics",
+      "date": "2023"
+    },
+    {
+      "title": "Research Grant (USD 102000)",
+      "awarder": "Latin American Meeting of Economists",
+      "date": "2010"
+    },
+    {
+      "title": "Teaching Award (USD 205000)",
+      "awarder": "Center for Rural Development",
+      "date": "2026"
+    },
+    {
+      "title": "Travel Grant (Competitive award)",
+      "awarder": "National Science Council",
+      "date": "2015"
+    },
+    {
+      "title": "Teaching Award (Competitive award)",
+      "awarder": "Northbridge University",
+      "date": "2026"
     }
   ],
   "talks": [
     {
-      "event": "UW-Madison Joseph L. Krislov Labor Workshop",
-      "date": "2025-03-03"
+      "event": "Pacific Conference on Development, Bogota. Rural Roads and Credit Constraints: Evidence from Administrative Data",
+      "date": "2009"
     },
     {
-      "event": "Girls Make I.T. Better, with FRBC's Economics Education Department",
-      "date": "2021-03-04"
+      "event": "Annual Meeting of the Development Economics Association, Bogota. Cash Transfers and Farm Productivity in Sub-Saharan Africa",
+      "date": "2021"
     },
     {
-      "event": "Research Code Camp, with FRBC's Economics Education Department",
-      "date": "2021-07-12 to 2021-07-16"
+      "event": "Seminar Series, Center for Rural Development, Chicago. Cooperative Membership and Intergenerational Mobility in Sub-Saharan Africa",
+      "date": "2013"
+    },
+    {
+      "event": "Northbridge Development Workshop, Mexico City. Female Employment and Wage Inequality in Northern India",
+      "date": "2011"
+    },
+    {
+      "event": "Annual Conference on Agricultural Policy, Madrid. Mobile Money and Intergenerational Mobility in Colombia",
+      "date": "2023"
+    },
+    {
+      "event": "Annual Meeting of the Development Economics Association, Lisbon. Crop Insurance and Consumption Smoothing: Evidence from a Natural Experiment",
+      "date": "2008"
+    },
+    {
+      "event": "Midwest Economic Theory and Development Meeting, Berlin. Microfinance and Local Prices in Colombia",
+      "date": "2020"
+    },
+    {
+      "event": "Seminar Series, Center for Rural Development, Berlin. Market Access and Wage Inequality Evidence from Household Panels",
+      "date": "2011"
+    },
+    {
+      "event": "Workshop on Household Finance, Santiago. Teacher Incentives and Farm Productivity in Northern India",
+      "date": "2019"
+    },
+    {
+      "event": "European Conference on Rural Economics, Lima. Irrigation and Local Prices in Southeast Asia",
+      "date": "2019"
+    },
+    {
+      "event": "Latin American Meeting of Economists, Santiago. Land Titling and Food Security: in Northern India",
+      "date": "2026"
+    },
+    {
+      "event": "Annual Meeting of the Development Economics Association, Boston. Savings Groups and Women's Bargaining Power in Sub-Saharan Africa",
+      "date": "2013"
+    },
+    {
+      "event": "Midwest Economic Theory and Development Meeting, Bogota. Market Access and Local Prices: in Sub-Saharan Africa",
+      "date": "2025"
+    },
+    {
+      "event": "European Conference on Rural Economics, Lisbon. Irrigation and Wage Inequality in Highland Ecuador",
+      "date": "2015"
+    },
+    {
+      "event": "Latin American Meeting of Economists, Lisbon. Informal Labor and Firm Entry in Southeast Asia",
+      "date": "2008"
+    },
+    {
+      "event": "Northbridge Development Workshop, Bogota. Price Shocks and Local Prices: Evidence from a Randomized Trial",
+      "date": "2024"
+    },
+    {
+      "event": "Northbridge Development Workshop, Quito. Price Shocks and Women's Bargaining Power: in Highland Ecuador",
+      "date": "2012"
+    },
+    {
+      "event": "Annual Conference on Agricultural Policy, Oslo. Mobile Money and Child Schooling Evidence from a Randomized Trial",
+      "date": "2017"
     }
   ],
-  "references": [],
-  "extra": [
+  "references": [
     {
-      "id": "x1",
-      "title": "Research Experience and Other Employment",
-      "items": [
-        {
-          "title": "Project Assistant",
-          "detail": "Institute for Research on Poverty",
-          "date": "May 2026 – Present"
-        },
-        {
-          "title": "Research Analyst",
-          "detail": "Federal Reserve Bank of Cleveland",
-          "date": "August 2019 – August 2022"
-        },
-        {
-          "title": "Research Analyst Intern, Education Analytics",
-          "detail": "",
-          "date": "June 2017 – July 2018"
-        }
-      ]
+      "name": "Prof. Mei Tanaka",
+      "title": "",
+      "institution": "Northbridge University",
+      "email": "mei.tanaka@example.edu"
     },
     {
-      "id": "x2",
-      "title": "Service",
-      "items": [
-        {
-          "title": "Student Research Group Organizer",
-          "detail": "Wisconsin Economics Graduate Organization",
-          "date": "2024 – 2025"
-        },
-        {
-          "title": "Faculty Liaison",
-          "detail": "Wisconsin Economics Graduate Organization",
-          "date": "2026 – 2027"
-        },
-        {
-          "title": "President",
-          "detail": "Wisconsin Economics Graduate Organization",
-          "date": "2024 – 2025"
-        },
-        {
-          "title": "Cohort Representative",
-          "detail": "",
-          "date": "2022 – 2026"
-        }
-      ]
+      "name": "Prof. Daniel Okafor",
+      "title": "",
+      "institution": "Universidad Andina",
+      "email": "daniel.okafor@example.edu"
     },
     {
-      "id": "x3",
-      "title": "Technical Skills",
-      "items": [
-        {
-          "title": "R, Julia, Stata, MATLAB, Excel, LaTeX",
-          "detail": "",
-          "date": ""
-        }
-      ]
+      "name": "Prof. Ingrid Solberg",
+      "title": "",
+      "institution": "Eastvale University",
+      "email": "ingrid.solberg@example.edu"
     }
   ],
+  "extra": [],
   "meta": {
     "cvtogit": {
       "sectionOrder": [
         "research",
-        "teaching",
         "education",
+        "teaching",
         "awards",
         "talks",
-        "x1",
-        "x2",
-        "x3",
         "references"
       ],
       "hiddenSections": [
-        "references",
-        "x1"
+        "references"
       ],
       "showEmail": true,
       "showBadge": true,
       "theme": "classic",
-      "lang": "en",
-      "palette": "ocean"
+      "lang": "en"
     }
   }
 }
