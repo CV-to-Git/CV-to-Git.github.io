@@ -1,72 +1,30 @@
 {
   "basics": {
-    "name": "Jinpeng Shi",
-    "label": "Ph.D. Candidate in Economics",
-    "affiliation": "George Mason University",
-    "email": "jshi23@gmu.edu",
-    "location": "Fairfax, VA",
-    "summary": "I am a Ph.D. candidate in Economics at George Mason University, expected in 2027. I study labor economics, applied microeconomics, applied econometrics and the economics of AI, with a focus on how technological change shapes intergenerational mobility. My job market paper, \"Returns to Skills, Technological Change, and Intergenerational Mobility,\" links PSID parents and children to DOT and O*NET skill descriptors.",
+    "name": "Rachel Widra",
+    "label": "PhD Student in Economics",
+    "affiliation": "University of Wisconsin-Madison",
+    "email": "rwidra@wisc.edu",
+    "location": "Madison, WI",
+    "summary": "I am Rachel Widra, a PhD student in Economics at the University of Wisconsin-Madison. I study labor economics, education economics and urban economics. My work-in-progress paper \"The Effects of Public School Locations on Parental Employment\" is one of several current projects, and I hold a Richard A. Meese Dissertation Fellowship.",
     "cvUrl": "",
-    "profiles": [
-      {
-        "network": "Website",
-        "url": "https://jinpengshi.github.io/"
-      }
-    ]
+    "profiles": []
   },
   "research": {
     "interests": [
       "Labor Economics",
-      "Applied Microecoomics",
-      "Applied Econometrics",
-      "Economics of AI"
+      "Education Economics",
+      "Urban Economics"
     ],
     "featured": {
-      "label": "Job Market Paper",
-      "title": "Returns to Skills, Technological Change, and Intergenerational Mobility",
+      "label": "Job market paper",
+      "title": "",
       "coauthors": [],
-      "abstract": "Skill-biased technological change has sharply raised the labor market return to cognitive skills, yet U.S. intergenerational income persistence has remained largely unchanged. To explain this divergence, I link parents and children in the Panel Study of Income Dynamics (PSID) to historical Dictionary of Occupational Titles (DOT) and O*NET skill descriptors from 1965 to 2023. Decomposing the intergenerational elasticity of income (IGE) across the 1950s–1980s birth cohorts, I show that cognitive requirements account for the largest skill-based share of persistence. However, a 65 percent rise in cognitive returns was neutralized by a 36 percent decline in the parental-income gradient of cognitive job sorting. Incorporating time-varying occupational profiles reveals that within-occupation task upgrading contributes virtually zero to income persistence because cross-occupation cognitive hierarchies remain stable over time. Furthermore, holding parental starting positions fixed eliminates the apparent post-war decline in upward occupational mobility, yet stark class gaps in reaching top cognitive jobs persist. Thus, while technological change widens cross-sectional inequality through rising skill premia and within-job task evolution, shifting intergenerational mobility requires moving out of parental occupations and expanding access to high-skill work.",
+      "abstract": "",
       "links": []
     },
     "papers": [
       {
-        "title": "When District Attorneys Decide: Election Cycles and Prosecuting Behaviors",
-        "status": "Working paper",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "A Theory of Intergenerational Mobility: Heterogeneous Returns and Social Capital",
-        "status": "Working paper",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Innovation In Product Iteration",
-        "status": "Working paper",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Intergenerational Mobility Accounting Over A Century",
-        "status": "Working paper",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Returns To Skills, Artificial Intelligence, And The Future Of Intergenerational Mobility",
+        "title": "The Effects of Public School Locations on Parental Employment",
         "status": "Work in progress",
         "venue": "",
         "year": "",
@@ -75,7 +33,7 @@
         "links": []
       },
       {
-        "title": "On The Monotonicity of Mendelian Randomization",
+        "title": "Wage Transparency Laws and Firms' Use of Labor Market Intermediaries",
         "status": "Work in progress",
         "venue": "",
         "year": "",
@@ -84,7 +42,7 @@
         "links": []
       },
       {
-        "title": "Cognitive Hysteresis: Separating Deliberation Barriers From Switching Costs In Dynamic Choice",
+        "title": "Why Does Public Pre-K Crowd Out Private Child Care? Evidence on Market Conditions and Program Design from Wisconsin",
         "status": "Work in progress",
         "venue": "",
         "year": "",
@@ -93,38 +51,37 @@
         "links": []
       },
       {
-        "title": "Publishing Via Networking",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
+        "title": "Private Well Water Treatment in Wisconsin: A Cost-Benefit Analysis",
+        "status": "Policy brief, La Follette School of Public Affairs Report",
+        "venue": "La Follette School of Public Affairs Report",
+        "year": "2024",
+        "coauthors": [
+          "Caroline Riordan",
+          "Sammy Rothman",
+          "Al Schultz"
+        ],
         "abstract": "",
         "links": []
       },
       {
-        "title": "Children As Risky Assets",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
+        "title": "Boomerang Kids in the Pandemic: How High-Income Families Are Their Own Safety Net",
+        "status": "Published",
+        "venue": "Economic Commentary, Federal Reserve Bank of Cleveland, No. 2021-21",
+        "year": "2021",
+        "coauthors": [
+          "André Victor D. Luduvice"
+        ],
         "abstract": "",
         "links": []
       },
       {
-        "title": "Learning From Randomness: The Mechanics and Identification of Non-shared Environment",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
-        "abstract": "",
-        "links": []
-      },
-      {
-        "title": "Uniformly Fast And Efficient Optimization In Genome-wide Association Studies",
-        "status": "Work in progress",
-        "venue": "",
-        "year": "",
-        "coauthors": [],
+        "title": "What Held Back Employment during the Covid-19 Pandemic and Recovery?",
+        "status": "Published",
+        "venue": "Economic Commentary, Federal Reserve Bank of Cleveland",
+        "year": "2021",
+        "coauthors": [
+          "Mark Schweitzer"
+        ],
         "abstract": "",
         "links": []
       }
@@ -132,224 +89,126 @@
   },
   "education": [
     {
-      "institution": "George Mason University",
-      "studyType": "Doctorate",
-      "area": "Ph.D. in Economics",
-      "endDate": "2027 (Expected)"
+      "institution": "University of Wisconsin - Madison",
+      "studyType": "PhD",
+      "area": "Economics",
+      "endDate": "Present"
     },
     {
-      "institution": "University of Barcelona",
-      "studyType": "Master",
-      "area": "M.Sc. in Economics",
-      "endDate": "2021"
+      "institution": "University of Wisconsin - Madison",
+      "studyType": "MS",
+      "area": "Economics",
+      "endDate": "2025"
     },
     {
-      "institution": "University of Copenhagen",
-      "studyType": "Exchange",
-      "area": "Erasmus Exchange",
-      "endDate": "2020 – 2021"
-    },
-    {
-      "institution": "Jilin University of Finance and Economics",
-      "studyType": "Bachelor",
-      "area": "B.Sc. in Economics",
-      "endDate": "2017"
+      "institution": "University of Wisconsin - Madison",
+      "studyType": "BA",
+      "area": "Economics with a Mathematical Emphasis and English, Minor in Mathematics",
+      "endDate": "2019"
     }
   ],
-  "teaching": [
-    {
-      "course": "Econ 309 Economic Problems and Public Policies (Online & In Person)",
-      "role": "Instructor",
-      "institution": "George Mason University",
-      "term": "Summer 2025, Fall 2026"
-    },
-    {
-      "course": "PhD Math Camp (Online)",
-      "role": "Instructor",
-      "institution": "George Mason University",
-      "term": "Summer 2025"
-    },
-    {
-      "course": "Econ 309 Economic Problems and Public Policies",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Spring 2026"
-    },
-    {
-      "course": "Econ 104 Macroeconomic Principles (In Person & Online)",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Fall 2025, Spring 2026"
-    },
-    {
-      "course": "Econ 103 Microeconomic Principles",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Fall 2025"
-    },
-    {
-      "course": "Econ 830 Mathematical Economics I (guest lecture on Math Econ)",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Fall 2025"
-    },
-    {
-      "course": "Econ 831 Mathematical Economics II (PhD Micro) (guest lecture on General Equilibrium)",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Spring 2024, 2025"
-    },
-    {
-      "course": "Econ 496/Econ 695 Economics and Biosocial Data (tutorials on Regression Basics, Instrumental Variable)",
-      "role": "Teaching Assistant",
-      "institution": "George Mason University",
-      "term": "Spring 2024"
-    }
-  ],
+  "teaching": [],
   "awards": [
     {
-      "title": "Richard Sutch Award",
-      "awarder": "Social Science History Association",
-      "date": "2026"
+      "title": "Richard A. Meese Dissertation Fellowship",
+      "awarder": "",
+      "date": "Spring 2027"
     },
     {
-      "title": "Graduate Lecturer",
-      "awarder": "Department of Economics, George Mason University",
-      "date": "2026"
-    },
-    {
-      "title": "Graduate Summer Research Assistantship",
-      "awarder": "Graduate Division, George Mason University",
-      "date": "2026"
-    },
-    {
-      "title": "Graduate Teaching Assistantship",
-      "awarder": "Department of Economics, George Mason University",
-      "date": "2025-2026"
-    },
-    {
-      "title": "Graduate Student Travel Fund",
-      "awarder": "George Mason University",
+      "title": "Juli Plant Grainger Summer Research Scholarship",
+      "awarder": "",
       "date": "2025, 2026"
     },
     {
-      "title": "IHS Humane Studies Fellowship",
+      "title": "Institute for Research on Poverty Graduate Research Fellow",
+      "awarder": "Institute for Research on Poverty",
+      "date": "2025"
+    },
+    {
+      "title": "Institute of Education Sciences (IES) Predoctoral Fellowship",
+      "awarder": "Institute of Education Sciences (IES)",
+      "date": "2023 – 2026"
+    },
+    {
+      "title": "Guy Black Memorial Fellowship",
       "awarder": "",
-      "date": "2024"
+      "date": "2022"
     },
     {
-      "title": "Graduate Research Assistantship, ICES",
-      "awarder": "George Mason University",
-      "date": "2021-2025"
-    },
-    {
-      "title": "Vice Rector Scholarship",
-      "awarder": "University of Barcelona",
-      "date": "2021"
-    },
-    {
-      "title": "Erasmus Scholarship",
-      "awarder": "University of Barcelona",
-      "date": "2020"
+      "title": "Ed Draminski Scholarship",
+      "awarder": "Department of Economics",
+      "date": "2018"
     }
   ],
   "talks": [
     {
-      "event": "Mason Graduate Interdisciplinary Conference (scheduled)",
-      "date": "2026"
+      "event": "UW-Madison Joseph L. Krislov Labor Workshop",
+      "date": "2025-03-03"
     },
     {
-      "event": "Washington Area Meeting of Economic Scientists (scheduled)",
-      "date": "2026"
+      "event": "Girls Make I.T. Better, with FRBC's Economics Education Department",
+      "date": "2021-03-04"
     },
     {
-      "event": "Economic and Business History Society Annual Meeting (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "Econometric Society North American Summer Meeting (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "International Conference on Empirical Economics (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "Conference on Empirical Legal Studies (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "Annual Meeting of the Social Science History Association (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "Southern Economic Association Annual Meeting (scheduled)",
-      "date": "2026"
-    },
-    {
-      "event": "Aix-Marseille School of Economics Summer School",
-      "date": "2025"
+      "event": "Research Code Camp, with FRBC's Economics Education Department",
+      "date": "2021-07-12 to 2021-07-16"
     }
   ],
-  "references": [
-    {
-      "name": "Cesar Martinelli",
-      "title": "",
-      "institution": "Interdisciplinary Center for Economic Science, George Mason University",
-      "email": "cmarti33@gmu.edu"
-    },
-    {
-      "name": "Timothy Groseclose",
-      "title": "",
-      "institution": "Center for Study of Public Choice, George Mason University",
-      "email": "tgrosecl@gmu.edu"
-    },
-    {
-      "name": "Yijia Lu",
-      "title": "",
-      "institution": "Antonin Scalia Law School, George Mason University",
-      "email": "ylu25@gmu.edu"
-    },
-    {
-      "name": "Cauê Dobbin",
-      "title": "",
-      "institution": "Department of Economics, Georgetown University",
-      "email": "Caue.Dobbin@georgetown.edu"
-    }
-  ],
+  "references": [],
   "extra": [
     {
       "id": "x1",
-      "title": "Skills",
+      "title": "Research Experience and Other Employment",
       "items": [
         {
-          "title": "Programming",
-          "detail": "Matlab, Python, R, Stata, HTML/CSS, JavaScript, SQL",
-          "date": ""
+          "title": "Project Assistant",
+          "detail": "Institute for Research on Poverty",
+          "date": "May 2026 – Present"
+        },
+        {
+          "title": "Research Analyst",
+          "detail": "Federal Reserve Bank of Cleveland",
+          "date": "August 2019 – August 2022"
+        },
+        {
+          "title": "Research Analyst Intern, Education Analytics",
+          "detail": "",
+          "date": "June 2017 – July 2018"
         }
       ]
     },
     {
       "id": "x2",
-      "title": "Languages",
+      "title": "Service",
       "items": [
         {
-          "title": "Chinese",
-          "detail": "Native",
-          "date": ""
+          "title": "Student Research Group Organizer",
+          "detail": "Wisconsin Economics Graduate Organization",
+          "date": "2024 – 2025"
         },
         {
-          "title": "English",
-          "detail": "Fluent",
-          "date": ""
+          "title": "Faculty Liaison",
+          "detail": "Wisconsin Economics Graduate Organization",
+          "date": "2026 – 2027"
         },
         {
-          "title": "Spanish",
-          "detail": "Beginner",
-          "date": ""
+          "title": "President",
+          "detail": "Wisconsin Economics Graduate Organization",
+          "date": "2024 – 2025"
         },
         {
-          "title": "Portuguese",
+          "title": "Cohort Representative",
+          "detail": "",
+          "date": "2022 – 2026"
+        }
+      ]
+    },
+    {
+      "id": "x3",
+      "title": "Technical Skills",
+      "items": [
+        {
+          "title": "R, Julia, Stata, MATLAB, Excel, LaTeX",
           "detail": "",
           "date": ""
         }
@@ -366,6 +225,7 @@
         "talks",
         "x1",
         "x2",
+        "x3",
         "references"
       ],
       "hiddenSections": [
@@ -373,9 +233,9 @@
       ],
       "showEmail": true,
       "showBadge": true,
-      "theme": "classic",
+      "theme": "sidebar",
       "lang": "en",
-      "linkStyle": "icons"
+      "palette": "ocean"
     }
   }
 }
