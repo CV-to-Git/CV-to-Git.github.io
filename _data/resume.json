@@ -219,8 +219,8 @@
     "cvtogit": {
       "sectionOrder": [
         "research",
-        "education",
         "teaching",
+        "education",
         "awards",
         "talks",
         "x1",
@@ -229,11 +229,12 @@
         "references"
       ],
       "hiddenSections": [
-        "references"
+        "references",
+        "x1"
       ],
       "showEmail": true,
       "showBadge": true,
-      "theme": "sidebar",
+      "theme": "classic",
       "lang": "en",
       "palette": "ocean"
     }
